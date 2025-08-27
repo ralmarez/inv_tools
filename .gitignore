@@ -1,0 +1,35 @@
+# Bytecode and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+env/
+
+# Package distribution
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Pipenv and Poetry
+Pipfile.lock
+poetry.lock
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# pytest cache
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# MyPy and other static analysis
+.mypy_cache/
+.dmypy.json
+.pyre/
