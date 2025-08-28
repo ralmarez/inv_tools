@@ -1,2 +1,7 @@
 Pickle Data includes:
 tickers
+
+
+Get a S&P 500 stock list
+
+Get a high option volume list of tickers
